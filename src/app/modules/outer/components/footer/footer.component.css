@@ -1,0 +1,99 @@
+/* Estilos generales del footer */
+.footer {
+    background-color: #ffffff; /* Fondo del footer */
+    padding: 3rem 0;
+    font-family: 'DM Sans', sans-serif;
+    color: #333;
+}
+
+/* Contenedor general del footer */
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+/* Secciones del footer */
+.footer-section {
+    flex: 1;
+    padding: 1rem;
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    font-family: 'Merriweather', serif;
+    color: #e60000; /* Rojo del logo */
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+/* Estilo para el texto de la sección About */
+.about p {
+    font-size: 1rem;
+    color: #555;
+}
+
+/* Estilo para los enlaces adicionales */
+.links ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.links ul li {
+    margin-bottom: 0.5rem;
+}
+
+.links ul li a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.links ul li a:hover {
+    color: #e60000;
+}
+
+/* Estilo de los íconos sociales */
+.social-icons {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-icon {
+    color: #3f4140;
+    font-size: 1.2rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #d50000;
+}
+
+/* Estilo para la sección de redes sociales */
+.social-icon.instagram:hover {
+    color: #e60000;
+}
+
+.social-icon.facebook:hover {
+    color: #3b5998;
+}
+
+.social-icon.tiktok:hover {
+    color: #000000;
+}
+
+/* Estilo para el pie de página */
+.footer-bottom {
+    background-color: #d50000;
+    padding: 1rem 0;
+    text-align: center;
+    color: white;
+    font-size: 0.9rem;
+}

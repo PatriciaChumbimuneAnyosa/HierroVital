@@ -1,0 +1,154 @@
+/* Base style */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Mozilla+Headline:wght@200..700&display=swap');
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #fff;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.informacion-section {
+    background-color: #f9f9f9;
+    padding: 40px 20px;
+}
+
+.section-header {
+    margin-bottom: 30px;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #cc0000;
+    text-transform: uppercase;
+    animation: fadeInDown 1s ease-out;
+}
+
+.subheading {
+    font-size: 1.5rem;
+    color: #cc0000;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+.section-content {
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+    opacity: 0;
+    animation: fadeIn 1s ease-in-out forwards;
+}
+
+.card {
+    border: none;
+    border-radius: 10px;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+/* List styling */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+ul li {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    opacity: 0;
+    animation: fadeIn 1s ease-out forwards;
+    animation-delay: 0.3s;
+}
+
+ul li i {
+    color: #cc0000;
+    margin-right: 10px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        transform: translateY(-50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Icono de "dificultad para respirar" actualizado */
+.bi-breathing {
+    font-size: 1.5rem;
+    color: #cc0000;
+}
+
+/* Add hover effect for list items */
+ul li:hover {
+    background-color: #f2f2f2;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Enhanced card hover animation */
+.card-body:hover {
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    transition: box-shadow 0.3s ease;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .title {
+        font-size: 2rem;
+    }
+
+    .subheading {
+        font-size: 1.3rem;
+    }
+}
+
+/* Color contrast improvements for accessibility */
+h1, h2, h3 {
+    color: #cc0000;
+}
+
+.card-body p, ul li {
+    color: #666;
+}
+
+.card-body {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Icon animation */
+ul li i {
+    animation: iconFadeIn 1s ease-in-out;
+}
+
+@keyframes iconFadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}

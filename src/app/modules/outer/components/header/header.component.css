@@ -1,0 +1,102 @@
+/* Importar las fuentes */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+/* Estilos generales */
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f8f9fa;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #e60000; /* Color rojo del logo */
+    text-align: center; /* Centra todo el contenido del navbar */
+    padding: 0.5rem 0; /* Reducir el padding para que todo encaje mejor */
+}
+
+.navbar-brand {
+    font-family: 'Merriweather', serif;
+    font-size: 1.8rem;
+    color: white;
+    font-weight: 700;
+}
+
+.navbar-nav {
+    display: flex;
+    justify-content: center; /* Centra los enlaces */
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    flex-wrap: nowrap; /* Evita que los elementos se envuelvan a la siguiente línea */
+}
+
+.navbar-nav .nav-item {
+    margin-right: 15px; /* Reducir el margen entre los elementos */
+    display: flex;
+    align-items: center;
+}
+
+.navbar-nav .nav-link {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem; /* Tamaño de letra reducido */
+    color: white;
+    text-transform: none; /* Evita que el texto esté en mayúsculas */
+    margin-left: 10px; /* Espacio entre el icono y el texto */
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap; /* Asegura que el texto no se envuelva */
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ee9595; /* Color dorado en hover */
+}
+
+.navbar-nav .nav-link i {
+    font-size: 1.2rem; /* Tamaño del ícono */
+}
+
+/* Navbar Toggler (para dispositivos pequeños) */
+.navbar-toggler-icon {
+    background-color: white;
+}
+
+.navbar-toggler {
+    border-color: white;
+}
+
+/* Formulario de búsqueda */
+.form-control {
+    border-radius: 30px;
+    padding: 10px;
+}
+
+.btn-outline-success {
+    border-radius: 30px;
+    color: #e60000;
+    border-color: #e60000;
+}
+
+.btn-outline-success:hover {
+    background-color: #e60000;
+    color: white;
+}
+
+.btn-primary {
+    background-color: #e60000;
+    border-color: #e60000;
+    color: white;
+    border-radius: 30px;
+}
+
+.btn-primary:hover {
+    background-color: white;
+    color: #e60000;
+}
+
+/* Estilo del contenedor del Navbar */
+.container {
+    max-width: 1200px;
+}

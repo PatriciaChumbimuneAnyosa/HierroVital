@@ -1,0 +1,139 @@
+/* Importar las fuentes */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+/* Estilos generales */
+body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: #f0bfbf; /* Fondo oscuro */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Contenedor general */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    height: 100%; /* Ajustar la altura al 100% */
+}
+
+/* Contenedor dividido entre login y registro */
+.login-register-container {
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 800px;
+    height: 450px;
+}
+
+/* Línea divisora entre login y registro */
+.divider {
+    width: 2px;
+    background-color: #e60000;
+    height: 100%;
+}
+
+/* Estilo de las secciones del formulario (login y registro) */
+.form-container {
+    flex: 1;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+h2 {
+    font-family: 'Merriweather', serif;
+    color: #e60000; /* Rojo del logo */
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+/* Estilo para las secciones de login y registro */
+.login-form {
+    background-color: #f9f9f9;
+}
+
+.register-form {
+    background-color: #fff4f4;
+}
+
+/* Input de los formularios */
+.input-group {
+    margin-bottom: 1.5rem;
+    width: 100%;
+}
+
+.input-group label {
+    font-weight: 600;
+    color: #333;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #e60000;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    padding: 1rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.btn-login {
+    background-color: #e60000;
+    color: white;
+}
+
+.btn-login:hover {
+    background-color: #d50000;
+}
+
+.btn-register {
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-register:hover {
+    background-color: #218838;
+}
+
+/* Texto de cambio de formulario */
+.switch-form {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.switch-link {
+    color: #e60000;
+    text-decoration: none;
+}
+
+.switch-link:hover {
+    text-decoration: underline;
+}
